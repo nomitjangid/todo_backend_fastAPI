@@ -7,6 +7,15 @@ backend/uploads/*
 !backend/uploads/.gitkeep
 backend/*.log
 
+*.py[cod]
+venv/
+.env
+uploads/*
+!uploads/.gitkeep
+*.log
+__pycache__/
+
+
 # Frontend (if you add one later)
 frontend/node_modules/
 frontend/dist/
